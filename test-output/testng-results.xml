@@ -1,87 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-10T19:14:55 IST" name="Suite" finished-at="2026-01-10T19:15:16 IST" duration-ms="21095">
+  <suite started-at="2026-01-12T18:27:42 IST" name="Default suite" finished-at="2026-01-12T18:27:42 IST" duration-ms="42">
     <groups>
     </groups>
-    <test started-at="2026-01-10T19:14:55 IST" name="Test" finished-at="2026-01-10T19:15:16 IST" duration-ms="21095">
-      <class name="com.testng.CrossBrowserTesting">
-        <test-method signature="chromeBrowser()[pri:0, instance:com.testng.CrossBrowserTesting@7c6908d7]" started-at="2026-01-10T19:14:55 IST" name="chromeBrowser" finished-at="2026-01-10T19:15:02 IST" duration-ms="6968" status="PASS">
+    <test started-at="2026-01-12T18:27:42 IST" name="Default test" finished-at="2026-01-12T18:27:42 IST" duration-ms="42">
+      <class name="com.testng.HardAssertMethod">
+        <test-method signature="softAssort()[pri:0, instance:com.testng.HardAssertMethod@7dcf94f8]" started-at="2026-01-12T18:27:42 IST" name="softAssort" finished-at="2026-01-12T18:27:42 IST" duration-ms="10" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- chromeBrowser -->
-        <test-method signature="edgeBrowser()[pri:0, instance:com.testng.CrossBrowserTesting@7c6908d7]" started-at="2026-01-10T19:15:02 IST" name="edgeBrowser" finished-at="2026-01-10T19:15:06 IST" duration-ms="4362" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- edgeBrowser -->
-        <test-method signature="firefoxBrowser()[pri:0, instance:com.testng.CrossBrowserTesting@7c6908d7]" started-at="2026-01-10T19:15:06 IST" name="firefoxBrowser" finished-at="2026-01-10T19:15:16 IST" duration-ms="9646" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- firefoxBrowser -->
-      </class> <!-- com.testng.CrossBrowserTesting -->
-      <class name="com.testng.SimpleAnnotations">
-        <test-method is-config="true" signature="propertySetting()[pri:0, instance:com.testng.SimpleAnnotations@bccb269]" started-at="2026-01-10T19:14:55 IST" name="propertySetting" finished-at="2026-01-10T19:14:55 IST" duration-ms="24" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- propertySetting -->
-        <test-method is-config="true" signature="browserLaunch()[pri:0, instance:com.testng.SimpleAnnotations@bccb269]" started-at="2026-01-10T19:14:55 IST" name="browserLaunch" finished-at="2026-01-10T19:14:55 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- browserLaunch -->
-        <test-method is-config="true" signature="urlLaunch()[pri:0, instance:com.testng.SimpleAnnotations@bccb269]" started-at="2026-01-10T19:14:55 IST" name="urlLaunch" finished-at="2026-01-10T19:14:55 IST" duration-ms="2" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- urlLaunch -->
-        <test-method is-config="true" signature="login()[pri:0, instance:com.testng.SimpleAnnotations@bccb269]" started-at="2026-01-10T19:14:55 IST" name="login" finished-at="2026-01-10T19:14:55 IST" duration-ms="2" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- login -->
-        <test-method signature="kids()[pri:0, instance:com.testng.SimpleAnnotations@bccb269]" started-at="2026-01-10T19:14:55 IST" name="kids" finished-at="2026-01-10T19:14:55 IST" duration-ms="14" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- kids -->
-        <test-method is-config="true" signature="logout()[pri:0, instance:com.testng.SimpleAnnotations@bccb269]" started-at="2026-01-10T19:14:55 IST" name="logout" finished-at="2026-01-10T19:14:55 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- logout -->
-        <test-method is-config="true" signature="login()[pri:0, instance:com.testng.SimpleAnnotations@bccb269]" started-at="2026-01-10T19:14:55 IST" name="login" finished-at="2026-01-10T19:14:55 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- login -->
-        <test-method signature="men()[pri:0, instance:com.testng.SimpleAnnotations@bccb269]" started-at="2026-01-10T19:14:55 IST" name="men" finished-at="2026-01-10T19:14:55 IST" duration-ms="3" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- men -->
-        <test-method is-config="true" signature="logout()[pri:0, instance:com.testng.SimpleAnnotations@bccb269]" started-at="2026-01-10T19:14:55 IST" name="logout" finished-at="2026-01-10T19:14:55 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- logout -->
-        <test-method is-config="true" signature="login()[pri:0, instance:com.testng.SimpleAnnotations@bccb269]" started-at="2026-01-10T19:14:55 IST" name="login" finished-at="2026-01-10T19:14:55 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- login -->
-        <test-method signature="women()[pri:0, instance:com.testng.SimpleAnnotations@bccb269]" started-at="2026-01-10T19:14:55 IST" name="women" finished-at="2026-01-10T19:14:55 IST" duration-ms="3" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- women -->
-        <test-method is-config="true" signature="logout()[pri:0, instance:com.testng.SimpleAnnotations@bccb269]" started-at="2026-01-10T19:14:55 IST" name="logout" finished-at="2026-01-10T19:14:55 IST" duration-ms="0" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- logout -->
-        <test-method is-config="true" signature="browserClose()[pri:0, instance:com.testng.SimpleAnnotations@bccb269]" started-at="2026-01-10T19:14:55 IST" name="browserClose" finished-at="2026-01-10T19:14:55 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- browserClose -->
-        <test-method is-config="true" signature="screenshot()[pri:0, instance:com.testng.SimpleAnnotations@bccb269]" started-at="2026-01-10T19:14:55 IST" name="screenshot" finished-at="2026-01-10T19:14:55 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- screenshot -->
-        <test-method is-config="true" signature="terminationBrowser()[pri:0, instance:com.testng.SimpleAnnotations@bccb269]" started-at="2026-01-10T19:15:16 IST" name="terminationBrowser" finished-at="2026-01-10T19:15:16 IST" duration-ms="0" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- terminationBrowser -->
-      </class> <!-- com.testng.SimpleAnnotations -->
-    </test> <!-- Test -->
-  </suite> <!-- Suite -->
+        </test-method> <!-- softAssort -->
+      </class> <!-- com.testng.HardAssertMethod -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>
